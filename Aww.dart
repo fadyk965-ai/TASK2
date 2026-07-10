@@ -163,4 +163,4 @@ class InfoRow extends StatelessWidget {
       ),
     );
   }
-}ش
+}
